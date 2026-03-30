@@ -173,3 +173,6 @@ pd_dump --cC --inserts -U freecodecamp worldcup > worldcup.sql
 pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
 git status
 git add .
+git commit -m "Save the database"
+git status
+git add .
