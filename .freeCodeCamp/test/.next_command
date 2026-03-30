@@ -169,3 +169,7 @@ echo "$($PSQL "SELECT SUM(winner_goals) FROM games")"
 ./queries.sh > my_output.txt
 diff my_output.txt expected_output.txt
 ./insert_data.sh
+pd_dump --cC --inserts -U freecodecamp worldcup > worldcup.sql
+pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+git status
+git add .
